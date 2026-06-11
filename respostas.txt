@@ -9,3 +9,5 @@ Arquivos não rastreados:
 respostas.txt
 
 Nada adicionado ao commit, mas arquivos não rastreados presentes (use "git add" para rastrear)
+
+a347823 (HEAD -> master) feat: cria arquivo README inicialEvidência
