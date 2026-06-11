@@ -11,3 +11,16 @@ respostas.txt
 Nada adicionado ao commit, mas arquivos não rastreados presentes (use "git add" para rastrear)
 
 a347823 (HEAD -> master) feat: cria arquivo README inicialEvidência
+diff --git a/tarefas.txt b/tarefas.txt
+index a9ec2de..da6bb4f 100644
+--- a/tarefas.txt
++++ b/tarefas.txt
+@@ -1,3 +1,4 @@
+ Comprar pão
+ Estudar git
+-Fazer exercícios
+\ No newline at end of file
++Fazer exercícios
++Ler documentação Versionamento
+\ No newline at end of file
+:
