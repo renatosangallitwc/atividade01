@@ -24,3 +24,5 @@ index a9ec2de..da6bb4f 100644
 +Ler documentação Versionamento
 \ No newline at end of file
 :
+eu acho que a diferença está no formato de exibição
+ele apresenta o git diff e o --git

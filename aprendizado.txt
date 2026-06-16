@@ -1,0 +1,5 @@
+1. Eu aprendi a inicializar um repositório (git init)
+2. Adicionar arquivos com git add . para a área de preparação 
+3. Aprendi o que é o git diff e ele compara mudanças nos arquivos
+4. Aprendi a usar o git commmit para salvar alterações
+5. ver as versões com o git log
